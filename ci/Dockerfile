@@ -4,7 +4,7 @@ ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/admin-backend
 ARG APP_VERSION=4.4.0
 # Base image updates are tracked in the platform changelog
-FROM eclipse-temurin:17.0.8_7-jdk-focal
+FROM eclipse-temurin:17-jdk
 LABEL org.opencontainers.image.title="admin-backend-ci"
 ENV CI=true MAVEN_OPTS=-Xmx1g
 WORKDIR /build
